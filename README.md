@@ -3,7 +3,7 @@ IoT Smart Energy Meter & Real-Time Anomaly Detection
 
 Real-time electrical load monitoring and fault anomaly detection system built with a Raspberry Pi, PZEM AC energy sensor module, Current Transformer (CT), and Python machine learning algorithms.
 
-![System Wiring Diagram](01_Hardware_Wiring/System_Wiring_Diagram.png)
+
 
 Project Objective
 -----------------
@@ -30,6 +30,3 @@ How to Run
 2. Install required Python packages using the requirements file inside 02_Python_ML_Code.
 3. Run the sensor logging script to capture live readings and execute the anomaly detection script to flag abnormal load events.
 
-Monitoring Results
-------------------
-![Dashboard and Anomaly Output](03_Sample_Data_and_Results/Dashboard_Anomaly_Output.png)
